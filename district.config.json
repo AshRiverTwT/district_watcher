@@ -1,0 +1,28 @@
+{
+  "eventLabel": "TATA IPL 2026 Match 27 - Sunrisers Hyderabad vs Chennai Super Kings",
+  "eventUrl": "https://www.district.in/events/tata-ipl-2026-match-31-sunrisers-hyderabad-vs-delhi-capitals-buy-tickets",
+  "pollIntervalSeconds": 60,
+  "availabilityPatterns": [
+    "buy tickets",
+    "book tickets",
+    "Book Tickets",
+    "Book Now"
+  ],
+  "blockPatterns": [
+    "notify me",
+    "coming soon",
+    "sold out",
+    "not live"
+  ],
+  "openPageOnMatch": false,
+  "stopAfterFirstAlert": false,
+  "repeatAlertsForSameMatch": true,
+  "ntfy": {
+    "enabled": true,
+    "server": "https://ntfy.sh",
+    "topic": "ashriverbms",
+    "token": ""
+  },
+  "stateFile": ".\\.state\\district-state.json",
+  "logFile": ".\\logs\\district.log"
+}
